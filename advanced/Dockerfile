@@ -1,5 +1,5 @@
 # ---------- build stage ----------
-FROM node:22 AS build
+FROM node:24.22.1 AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
