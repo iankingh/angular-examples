@@ -22,7 +22,7 @@ npm run e2e   # 先 ng serve :4200 再跑 Cypress
 
 ### 跨 demo 控制項 regression tests
 
-另有 4 個 browser tests，使用既有 Cypress runner 檢查 `features/`、`material-ui/`、`routing/`，不改變預設 welcome suite。先在三個終端各啟動一個 app（從 repository 根目錄執行，使用支援的 Node 22.22.3+）：
+另有 4 個 browser tests，使用既有 Cypress runner 檢查 `features/`、`material-ui/`、`routing/`，不改變預設 welcome suite。先在三個終端各啟動一個 app（從 repository 根目錄執行，使用 Node 26.x）：
 
 ```bash
 cd features && npm start -- --port 4202

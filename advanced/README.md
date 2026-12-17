@@ -7,7 +7,7 @@
 - **響應式表單** — typed `FormBuilder.group`，欄位驗證用 `Validators` + 自訂 `heroNameValidator`，群組驗證用 `crossFieldValidator`（`src/app/feature/hero-form/reactive-form/`）。
 - **驗證器復用** — 驗證邏輯寫成 `ValidatorFn`，指令與 reactive 表單共用同一份函式（`src/app/feature/hero-form/validators/`）。
 - **巢狀路由** — `/forms` 為父路由，子路由切換兩種表單（`src/app/app.routes.ts`）。
-- **Docker 部署** — 多階段 `Dockerfile` 以 Node 22 build、nginx serve，細節見 [`DEPLOY.md`](./DEPLOY.md)。
+- **Docker 部署** — 多階段 `Dockerfile` 以 Node 26 build、nginx serve，細節見 [`DEPLOY.md`](./DEPLOY.md)。
 
 ## 路由 / Routes
 - `/forms/template-driven-form` — 樣板驅動表單

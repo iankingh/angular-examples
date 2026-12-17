@@ -30,7 +30,7 @@ Runs Vitest via the `@angular/build:unit-test` builder.
 
 ## Docker (production)
 
-The multi-stage `Dockerfile` builds the app with Node 22 and serves the static `dist/` output with nginx, listening on `0.0.0.0:4201` (see `nginx.conf`).
+The multi-stage `Dockerfile` builds the app with Node 26 and serves the static `dist/` output with nginx, listening on `0.0.0.0:4201` (see `nginx.conf`).
 
 ```bash
 docker compose up --build

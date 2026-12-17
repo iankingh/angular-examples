@@ -16,15 +16,15 @@ Angular 學習範例集。根目錄下的每個分類都是可獨立安裝、執
 
 ## 技術棧 / Stack
 
-- Angular `22.2.3`、Angular CLI / build `22.2.4`
-- TypeScript `~6.0.2`、RxJS `~7.8`
-- Vitest `5.x`、jsdom `30.x`；`testing/` 另使用 Cypress `16.x`
-- Angular Material `22.x`（`forms/`、`material-ui/`）
+- Angular `22.3.4`、Angular CLI / build `22.3.2`
+- TypeScript `~6.0.3`、RxJS `~7.8`
+- Vitest `5.1.x`、jsdom `31.x`；`testing/` 另使用 Cypress `16.x`
+- Angular Material `22.3.x`（`forms/`、`material-ui/`）
 - Bootstrap `5.3.x`（`features/`）
 
 ## 環境需求 / Prerequisites
 
-- Node.js `24.22.1` LTS（從儲存庫根目錄執行 `nvm use`）、npm `11.20.0`
+- Node.js `26.x` LTS（從儲存庫根目錄執行 `nvm use`）、npm `11.21.3`
 - npm（各子專案均包含 `package-lock.json`）
 - QR 掃描示範需瀏覽器攝影機權限
 - `advanced/` 的容器範例另需 Docker Compose
