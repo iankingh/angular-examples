@@ -18,14 +18,16 @@ jobs:
 
       - name: Build & test every sub-project
         run: |
-          set -e
+          set -euo pipefail
           fail=0
-          for proj in $(find . -maxdepth 3 -name angular.json ! -path '*/node_modules/*' | sed 's|/angular.json||' | sort); do
+          projects=(advanced features forms http material-ui routing testing)
+          for proj in "${projects[@]}"; do
             echo "::group::$proj"
             (
-              cd "$proj"
-              npm ci
-              npm run build
+              test -f "$proj/angular.json" &&
+              cd "$proj" &&
+              npm ci &&
+              npm run build &&
               npm test -- --watch=false
             ) || { echo "::error::$proj failed"; fail=1; }
             echo "::endgroup::"
